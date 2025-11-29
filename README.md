@@ -92,15 +92,15 @@ S-a ieșit din sesiunea Bash cu comanda `exit`, ceea ce a oprit containerul. S-a
 *Pagina standard Apache afișată în browser la adresa localhost:8000*
 ### 3.5 Modificarea conținutului site-ului
 
-![image5](/images/image6.png)
+![image5](/images/image5.png)
 *Modificarea conținutului site-ului*
 
-![image6](/images/image7.png)
+![image6](/images/image6.png)
 *Pagina personalizată Hello, World! afișată în browser la localhost:8000*
 
 ### 3.6 Verificarea containerelor
 
-![image7](/images/image8.png)
+![image7](/images/image7.png)
 *Rezultatul comenzii `docker ps -a` arătând containerul laborator3*
 
 ---
